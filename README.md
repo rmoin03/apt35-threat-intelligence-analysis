@@ -20,3 +20,8 @@ Conducted a threat intelligence assessment of APT35 (Charming Kitten), an Irania
 - Intelligence Analysis
 - OSINT Collection
 - Technical Reporting
+
+## Author
+
+Rifah Moin
+B.S. Information Technology – Cybersecurity Concentration
